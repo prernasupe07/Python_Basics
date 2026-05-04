@@ -1,0 +1,4 @@
+hi everyone
+welcome to java programming
+noe we start i/o 
+file handling is an important topic in java
